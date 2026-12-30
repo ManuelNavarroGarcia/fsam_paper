@@ -142,7 +142,7 @@ ptyprocess==0.7.0
     # via pexpect
 pure-eval==0.2.2
     # via stack-data
-pyarrow==14.0.1
+pyarrow==26.0.1
     # via fsam_paper (setup.py)
 pycparser==2.21
     # via cffi
